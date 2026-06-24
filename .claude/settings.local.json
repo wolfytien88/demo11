@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"require\\('playwright'\\)\")",
+      "PowerShell(npm list *)",
+      "PowerShell(Start-Process \"C:\\\\Users\\\\student\\\\Documents\\\\demo\\\\space-invaders.html\")"
+    ]
+  }
+}
